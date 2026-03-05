@@ -4,10 +4,7 @@ env/
 .env
 .venv/
 
-# Large data files (too big for GitHub)
-scaled_features.csv
-user_aggregate_features.csv
-*.csv
+# Large data files tracked via Git LFS (see .gitattributes)
 
 # Python cache
 __pycache__/
